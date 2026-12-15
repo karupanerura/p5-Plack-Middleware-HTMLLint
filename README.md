@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/p5-Plack-Middleware-HTMLLint.svg?branch=master)](https://travis-ci.org/karupanerura/p5-Plack-Middleware-HTMLLint)
+[![Actions Status](https://github.com/karupanerura/p5-Plack-Middleware-HTMLLint/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/p5-Plack-Middleware-HTMLLint/actions)
 # NAME
 
 Plack::Middleware::HTMLLint - check syntax with HTML::Lint for PSGI application's response HTML
